@@ -1,9 +1,8 @@
 <p style="margin: 15px;" align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&width=435&lines=Hi+there!%F0%9F%91%8B+Im+CertifiedUHQ" alt="Welcome message">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&center=true&width=435&lines=Hello+there!%F0%9F%91%8B+Im+CertifiedUHQ" alt="Typing SVG" /></a>
 </p>
-<blockquote style="border-left: 5px solid #ccc; padding-left: 10px; margin: 20px;" align="center">
-  <p>I am currently <strong>18 years old</strong>, I'm a student at <strong><a href="https://lamanu.fr/">La Manu</a></strong> in <strong>France</strong>, I speak <strong>French and English</strong>.</p>
-</blockquote>
+
+<p style="text-align: center;">I am currently <strong>18 years old</strong>, I'm a student at <strong><a href="https://lamanu.fr/">La Manu</a></strong> in <strong>France</strong>, I speak <strong>French and English</strong>.</p>
 
 ## 
 
