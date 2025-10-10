@@ -4,7 +4,7 @@
 
 
 <div align="center">
-  <p>I am currently <strong>18 years old</strong>, I'm a student at <strong><a href="https://lamanu.fr/">La Manu</a></strong> in <strong>France</strong>, I speak <strong>French and English</strong>.</p>
+  <p>I am currently <strong>19 years old</strong>, I'm a student at <strong><a href="https://lamanu.fr/">La Manu</a></strong> in <strong>France</strong>, I speak <strong>French and English</strong>.</p>
 </div>
 
 ## 
