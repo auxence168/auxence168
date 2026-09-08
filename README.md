@@ -1,16 +1,16 @@
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,php,bootstrap,wordpress">
+    <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,nodejs,php,wordpress" />
   </a>
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,py,git,github,mysql,mongodb">
+    <img src="https://skillicons.dev/icons?i=java,cpp,py,flutter,git,github,mysql,mongodb" />
   </a>
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=sqlite,cloudflare,figma,ps,ai">
+    <img src="https://skillicons.dev/icons?i=sqlite,cloudflare,figma,ps,ai" />
   </a>
 </p>
 
