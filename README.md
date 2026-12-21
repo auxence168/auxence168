@@ -5,6 +5,4 @@
   </picture>
 </a>
 
-<img align="right" src="https://komarev.com/ghpvc/?username=certifieduhq&label=Profile%20views&color=2f6fe0&style=flat" alt="Profile views">
-
-Fondateur de [Qwaly](https://qwaly.agency), agence web à Amiens.
+<img align="right" src="https://komarev.com/ghpvc/?username=certifieduhq&label=Profile%20views&color=2f6fe0&style=flat" alt="Profile views">Fondateur de [Qwaly](https://qwaly.agency), agence web à Amiens.
