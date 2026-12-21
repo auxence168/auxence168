@@ -1,7 +1,7 @@
 <a href="https://qwaly.agency">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/colis-mobile.webp">
-    <img src="assets/colis.webp" width="846" alt="Un colis avec son étiquette d'expédition. Expéditeur : Auxence, Qwaly, Amiens, France. Contenu : e-commerce, sites web et logiciels sur mesure. Design : Figma, Photoshop, Illustrator, Blender. Sites : HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind, Bootstrap. Serveur et bots : PHP, WordPress, Node.js, Express, Discord.js, Claude API. Logiciels : Python, Java, C++, Rust, Tauri, Flutter. Données : MySQL, MongoDB, SQLite, Drizzle, Cloudflare, Apache, Git, GitHub.">
+    <source media="(max-width: 600px)" srcset="assets/colis-noir-mobile.webp">
+    <img src="assets/colis-noir.webp" width="846" alt="Un colis noir fermé par un scotch holographique Qwaly, avec son étiquette. Expéditeur : Auxence, Qwaly, Amiens, France. Contenu : e-commerce, sites web et logiciels sur mesure. Design : Figma, Photoshop, Illustrator, Blender. Sites : HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind, Bootstrap. Serveur et bots : PHP, WordPress, Node.js, Express, Discord.js, Claude API. Logiciels : Python, Java, C++, Rust, Tauri, Flutter. Données : MySQL, MongoDB, SQLite, Drizzle, Cloudflare, Apache, Git, GitHub.">
   </picture>
 </a>
 
